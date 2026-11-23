@@ -20,7 +20,7 @@
 
 ## T-02 — Create environment variable template
 
-- [ ] **Done**
+- [x] **Done** (verified: all 18 variables from requirements section 5 present; `grep -i password` shows only placeholders; no redis/kubernetes mentions)
 
 **Objective:** Document all configuration through environment variables.
 
@@ -34,7 +34,7 @@
 
 ## T-03 — PHP 8.4 container image (with Composer)
 
-- [ ] **Done**
+- [x] **Done**
 
 **Objective:** Build a `php:8.4-fpm` (Debian) image with the extensions Laravel + PostgreSQL need and Composer, running as a non-root user created from `HOST_UID`/`HOST_GID` build args.
 
