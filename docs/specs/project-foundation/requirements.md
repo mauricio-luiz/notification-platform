@@ -209,7 +209,7 @@ QUEUE_CONNECTION  sync
 ## 9. Consolidated Decisions
 
 - Composer (not Docker Compose) runs inside the `app` container; Docker Compose runs on the host's Docker engine.
-- Latest stable Laravel supporting PHP 8.4; the installed version is recorded here after T-07: _(pending)_.
+- Latest stable Laravel supporting PHP 8.4; the installed version is recorded here after T-07: Laravel: 13.x.
 - Single root `.env`; `src/.env` is removed after bootstrap; `LOG_CHANNEL=stderr`.
 - Test database created by `docker/postgres/init/01-create-test-db.sh`; it only runs on an empty volume, so an existing volume needs a one-time reset (`docker compose down -v`) or a manual `CREATE DATABASE`.
 - Images are pinned to explicit tags (see AC-08).

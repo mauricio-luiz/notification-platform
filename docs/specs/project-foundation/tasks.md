@@ -101,7 +101,7 @@
 
 ## T-07 — Bootstrap Laravel in `./src`
 
-- [ ] **Done**
+- [x] **Done** (verified: `artisan --version` reports Laravel 13.44.1; `src/artisan` and `src/composer.json` exist and are owned by the host user; `src/.env` removed; `APP_KEY` set in root `.env`; version recorded in requirements section 9)
 
 **Objective:** Create the Laravel project inside the `app` container with a one-off `docker compose run --rm app composer create-project`, with no host Composer.
 
