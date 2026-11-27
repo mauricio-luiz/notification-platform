@@ -116,7 +116,7 @@
 
 ## T-08 — Wire Laravel to environment variables and PostgreSQL
 
-- [ ] **Done**
+- [x] **Done** (verified: `database.default` = `pgsql`, host `db`, log channel `stderr`; `artisan migrate` exit 0 and cache/sessions tables present; changing `DB_DATABASE` in `.env` and recreating containers switched `current_database()` from `notification` to `notification_test` and back, no Docker file edited; `app` recreated to load the existing `APP_KEY`; PHPUnit connects to `DB_TEST_DATABASE` through `src/tests/bootstrap.php`; `phpunit` and `artisan test` exit 0, the latter with one missing-`.env` warning)
 
 **Objective:** Make Laravel read its configuration from the container environment and connect to `db`.
 
