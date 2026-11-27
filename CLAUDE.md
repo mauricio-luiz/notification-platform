@@ -73,7 +73,7 @@ docs/
 
 ### all
 
-notification-plataform/
+notification-platform/
 │
 ├── src/
 │   └── Laravel
