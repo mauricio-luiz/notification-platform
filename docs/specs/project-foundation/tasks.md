@@ -52,7 +52,7 @@
 
 ## T-04 — Nginx configuration
 
-- [ ] **Done**
+- [x] **Done** (verified in T-06: `nginx -t` OK inside the running Compose service, tag `nginx:1.30`)
 
 **Objective:** Configure Nginx to serve Laravel's `public/` and forward PHP requests to the `app` service.
 
@@ -65,7 +65,7 @@
 
 ## T-05 — Docker Compose: network, PostgreSQL and volume
 
-- [ ] **Done**
+- [x] **Done** (verified: `docker compose config`, `db` healthy, `select 1` on main and test DB, no published port, PostgreSQL 17.12, volume `notification-pgdata` present, data survived `down`/`up`)
 
 **Objective:** Start PostgreSQL via Compose with persistent storage and a health check.
 
@@ -85,7 +85,7 @@
 
 ## T-06 — Docker Compose: `app` and `nginx` services
 
-- [ ] **Done**
+- [x] **Done** (verified: `docker compose up -d --build` OK; `app`, `nginx` running and `db` healthy; PHP 8.4.28; only `nginx` publishes a port, 8080; `nginx` resolves `app`)
 
 **Objective:** Add `app` and `nginx` services to the same network, with `./src` mounted and `app` depending on a healthy `db`.
 

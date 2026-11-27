@@ -36,7 +36,7 @@ This specification contains **infrastructure only**. No notification business lo
 | AC-05 | Keep the infrastructure simple; no unnecessary abstractions.                                                              |
 | AC-06 | The design must allow multiple application instances in future stages (stateless app, shared state in external services). |
 | AC-07 | Redis, queues, workers and Kubernetes are **not** introduced in this specification (no code, image, compose service or env variable; documentation may mention them as future work). |
-| AC-08 | Image pinning policy: every image uses an explicit version tag (`php:8.4-fpm`, `postgres:17`, `nginx:<major.minor>` chosen at T-04 and recorded here). Never `latest` and never the floating `stable` tag. |
+| AC-08 | Image pinning policy: every image uses an explicit version tag (`php:8.4-fpm`, `postgres:17`, `nginx:1.30`, the version chosen for T-04). Never `latest` and never the floating `stable` tag. |
 
 ## 3. Infrastructure Components and Responsibilities
 
